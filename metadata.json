@@ -1,0 +1,6 @@
+{
+  "name": "DOSTRO CAFE",
+  "description": "More Than Coffee. A World of Experiences. Discover DOSTRO CAFE — Friends • Food • Forever. Explore our menu, ambience, story, services, and franchise enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

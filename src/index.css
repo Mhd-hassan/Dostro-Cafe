@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  /* Official DOSTRO CAFE Brand Palette */
+  --color-emerald-primary: #063b2d;
+  --color-forest-deep: #09271f;
+  --color-luxury-dark: #041c16;
+  --color-gold-champagne: #c9a45c;
+  --color-gold-metallic: #d9b66f;
+  --color-gold-warm: #e6c98a;
+  --color-ivory: #f6f0e4;
+  --color-cream: #eee5d5;
+  --color-charcoal: #202820;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #041c16;
+  color: #f6f0e4;
+  font-family: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #041c16;
+  color: #f6f0e4;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Display typography helpers */
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Balanced headlines to prevent orphan single words */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+/* Elegant gold hairline divider */
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 164, 92, 0.55) 20%,
+    rgba(230, 201, 138, 0.85) 50%,
+    rgba(201, 164, 92, 0.55) 80%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+/* Subtle gold focus ring for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #d9b66f;
+  outline-offset: 3px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #041c16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 164, 92, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 182, 111, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
